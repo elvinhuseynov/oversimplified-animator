@@ -1,0 +1,9 @@
+node_modules
+dist
+exports
+.render-cache
+test-results
+playwright-report
+review
+.DS_Store
+*.log

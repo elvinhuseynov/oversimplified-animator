@@ -1,0 +1,50 @@
+{
+  "name": "animated-history-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n web,render -c cyan,magenta \"vite\" \"tsx server/render-server.ts\"",
+    "dev:web": "vite",
+    "dev:render": "tsx server/render-server.ts",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:export": "tsx scripts/test-export.ts",
+    "stills": "tsx scripts/render-stills.ts",
+    "concepts": "tsx scripts/render-concepts.tsx",
+    "before-after": "tsx scripts/before-after.ts",
+    "proof": "tsx scripts/character-proof.tsx",
+    "proof:mp4": "tsx scripts/mp4-proof.ts"
+  },
+  "dependencies": {
+    "@remotion/player": "^4.0.541",
+    "idb-keyval": "^6.3.0",
+    "immer": "^11.2.9",
+    "lucide-react": "^1.69.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.541",
+    "zod": "^4.6.7",
+    "zustand": "^5.0.16"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@remotion/bundler": "^4.0.541",
+    "@remotion/renderer": "^4.0.541",
+    "@tailwindcss/vite": "^4.3.4",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "concurrently": "^10.0.6",
+    "jsdom": "^29.1.1",
+    "tailwindcss": "^4.3.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.0"
+  }
+}

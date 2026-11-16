@@ -1,0 +1,37 @@
+/** "Campaign table" palette — see ART_STYLE_GUIDE.md. */
+export const PALETTE = {
+  ink: '#2A211C',
+  paper: '#EDE3CC',
+  paperShade: '#DCCFB2',
+  coat: '#2F4A6E',
+  coatLight: '#3E5E88',
+  madder: '#A8432F',
+  brass: '#C99A3E',
+  brassLight: '#E2BC68',
+  skin: '#EEC39A',
+  skinShade: '#DFA67E',
+  skinLight: '#F7D9B9',
+  glove: '#F5F1E6',
+  trousers: '#BDB5A1',
+  boots: '#3A2F29',
+  hair: '#9B958A',
+  brow: '#5E574F',
+  eyeWhite: '#FBF8F0',
+  mouthDark: '#5A231E',
+  tongue: '#C2584A',
+  blush: '#E58C78',
+  sweat: '#BFDCE8',
+  wood: '#8A5A3B',
+  woodDark: '#6B4329',
+  woodLight: '#A87350',
+  letter: '#F7F1E1',
+  wall: '#D8C7A1',
+  wallShade: '#C7B38A',
+  floor: '#A88E68',
+  floorLine: '#8C7353',
+  olive: '#8F9763',
+  sea: '#8FA9B3',
+} as const;
+
+/** Outline width at 1080p. */
+export const OUTLINE = 6;
